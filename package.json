@@ -1,0 +1,15 @@
+{
+  "name": "saldometa",
+  "version": "1.0.0",
+  "description": "Verificação diária de saldo das contas de anúncio do Meta Ads via WhatsApp",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  }
+}
